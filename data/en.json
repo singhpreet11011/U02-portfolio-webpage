@@ -1,0 +1,202 @@
+{
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "techStack": "Tech Stack",
+      "projects": "Projects",
+      "contact": "Contact"
+    },
+    "hero": {
+      "greeting": "Hi 👋,",
+      "intro": "My name is",
+      "tagline": "I build smart, scalable solutions for the web, data, and beyond."
+    },
+    "about": {
+      "title": "About Me",
+      "description": "Versatile professional skilled in bridging business needs with technical solutions. Experienced in business analysis, full stack and software development, and marketing technology. Strong expertise in backend systems, API development, and database design — ensuring scalable, data-driven, and efficient solutions across modern platforms.",
+      "workTitle": "Work Experience",
+      "educationTitle": "Education",
+      "filterAll": "All",
+      "filterWork": "Work Experience",
+      "filterEducation": "Education"
+    },
+    "techStack": {
+      "title": "My Tech Stack",
+      "subtitle": "Technologies I've been working with recently"
+    },
+    "projects": {
+      "title": "Projects",
+      "subtitle": "Things I've built so far",
+      "liveDemo": "Live Demo",
+      "viewCode": "GitHub",
+      "gridView": "Grid view",
+      "listView": "List view"
+    },
+    "contact": {
+      "title": "Get In Touch",
+      "subtitle": "I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!"
+    },
+    "footer": {
+      "madeBy": "Designed and built by",
+      "with": "with",
+      "love": "Love",
+      "coffee": "Coffee"
+    },
+    "status": {
+      "fullTime": "Full Time",
+      "partTime": "Part-Time",
+      "internship": "Internship",
+      "freelance": "Freelance",
+      "ongoing": "Ongoing",
+      "completed": "Completed"
+    },
+    "misc": {
+      "loading": "Loading Portfolio...",
+      "present": "Present",
+      "readMore": "Read more",
+      "showLess": "Show less",
+      "backToTop": "Back to top",
+      "darkMode": "Dark",
+      "lightMode": "Light"
+    },
+    "cv": {
+      "personalInfo": {
+        "name": "Arshpreet Singh",
+        "title": "Full Stack Developer & Data Engineer",
+        "email": "arsh.preet.singh@outlook.com",
+        "linkedin": "https://www.linkedin.com/in/arshpreetsingh001211",
+        "location": "Stockholm, Sweden",
+        "summary": "Versatile professional skilled in bridging business needs with technical solutions. Experienced in business analysis, full stack and software development, and marketing technology. Strong expertise in backend systems, API development, and database design — ensuring scalable, data-driven, and efficient solutions across modern platforms."
+      },
+      "education": [
+        {
+          "degree": "Full Stack Developer",
+          "institution": "Chas Academy",
+          "location": "Stockholm, Sweden",
+          "startDate": "Aug 2025",
+          "endDate": "May 2027",
+          "status": "Ongoing",
+          "description": "Advanced full-stack development program covering modern web technologies, cloud services, and agile methodologies",
+          "skills": ["React", "Node.js", "TypeScript", "AWS", "Docker", "Agile"]
+        },
+        {
+          "degree": "Data Developer",
+          "institution": "IHM Business School",
+          "location": "Stockholm, Sweden",
+          "startDate": "Aug 2023",
+          "endDate": "May 2025",
+          "status": "Completed",
+          "description": "Specialized program in data engineering, big data technologies, and machine learning",
+          "skills": ["Python", "SQL", "Apache Spark", "Machine Learning", "ETL"]
+        },
+        {
+          "degree": "Certification in Cloud Computing",
+          "institution": "AWS Training Center",
+          "location": "Online",
+          "startDate": "Jan 2024",
+          "endDate": "Mar 2024",
+          "status": "Completed",
+          "description": "AWS Solutions Architect Associate certification preparation",
+          "skills": ["AWS", "Cloud Architecture", "DevOps"]
+        }
+      ],
+      "workExperience": [
+        {
+          "title": "Business Analyst",
+          "company": "Cognizant",
+          "location": "Stockholm, Sweden",
+          "startDate": "Sep 2025",
+          "endDate": "Present",
+          "employmentType": "Full Time",
+          "description": "Leading digital transformation initiatives and bridging technical solutions with business requirements",
+          "responsibilities": [
+            "Analyze business requirements and translate them into technical specifications",
+            "Collaborate with cross-functional teams to deliver enterprise solutions",
+            "Implement data-driven decision making processes",
+            "Optimize business processes using automation and AI"
+          ],
+          "technologies": ["JIRA", "Confluence", "SQL", "Power BI", "Python"]
+        },
+        {
+          "title": "MarTech Engineer",
+          "company": "Warner Bros. Discovery",
+          "location": "Stockholm, Sweden",
+          "startDate": "Oct 2024",
+          "endDate": "May 2025",
+          "employmentType": "Full Time",
+          "description": "Developed and maintained marketing technology stack for streaming services",
+          "responsibilities": [
+            "Built scalable ETL pipelines for marketing data processing",
+            "Integrated multiple marketing platforms via APIs",
+            "Developed real-time analytics dashboards",
+            "Reduced data processing time by 40% through optimization"
+          ],
+          "technologies": ["Node.js", "AWS", "MongoDB", "DynamoDB", "REST APIs"]
+        },
+        {
+          "title": "WordPress Web Developer",
+          "company": "Cosmo Consultants",
+          "location": "India",
+          "startDate": "Apr 2021",
+          "endDate": "Jul 2023",
+          "employmentType": "Part-Time",
+          "description": "Developed custom WordPress solutions for international clients",
+          "responsibilities": [
+            "Created custom WordPress themes and plugins",
+            "Implemented e-commerce solutions using WooCommerce",
+            "Optimized website performance and SEO",
+            "Managed client relationships and project timelines"
+          ],
+          "technologies": ["WordPress", "PHP", "MySQL", "JavaScript", "WooCommerce"]
+        },
+        {
+          "title": "Freelance Web Developer",
+          "company": "Self-Employed",
+          "location": "Remote",
+          "startDate": "Jun 2020",
+          "endDate": "Dec 2020",
+          "employmentType": "Freelance",
+          "description": "Provided web development services for small businesses",
+          "responsibilities": [
+            "Designed and developed responsive websites",
+            "Implemented SEO best practices",
+            "Managed hosting and domain configurations",
+            "Provided ongoing maintenance and support"
+          ],
+          "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap"]
+        }
+      ],
+      "projects": [
+        {
+          "title": "Scalable ETL Pipeline for Metadata Management",
+          "description": "Built a Node.js-based ETL pipeline (MongoDB → DynamoDB) with incremental updates and automated monitoring in AWS, reducing runtime by 40%. Implemented real-time data validation, error handling, and automated alerts for pipeline failures.",
+          "technologies": ["Node.js", "MongoDB", "DynamoDB", "AWS Lambda"]
+        },
+        {
+          "title": "Real-time Log Analysis and Smart Alarms",
+          "description": "Developed a serverless pipeline (AWS Lambda, CloudWatch, Slack API) for real-time log analysis and anomaly detection, reducing incident response time by 30%. Implemented machine learning algorithms for predictive alerting.",
+          "technologies": ["AWS Lambda", "CloudWatch", "Python", "Slack API"]
+        },
+        {
+          "title": "API Enhancements and Data Delivery Optimization",
+          "description": "Improved internal REST APIs with parameters, caching, and pagination, reducing response times by 50% and increasing reliable data delivery for marketing and analytics teams. Implemented GraphQL endpoints for flexible data queries.",
+          "technologies": ["Node.js", "Express", "GraphQL", "Redis"]
+        },
+        {
+          "title": "Full-Stack E-commerce Platform",
+          "description": "Developed a complete e-commerce solution with React frontend and Node.js backend. Features include user authentication, payment processing, inventory management, and real-time order tracking.",
+          "technologies": ["React", "Node.js", "MongoDB", "Stripe API"]
+        },
+        {
+          "title": "Real-time Analytics Dashboard",
+          "description": "Built a comprehensive analytics dashboard using React and D3.js for data visualization. Integrated with multiple data sources and implemented real-time updates using WebSocket connections.",
+          "technologies": ["React", "D3.js", "WebSocket", "PostgreSQL"]
+        },
+        {
+          "title": "Task Management Mobile App",
+          "description": "Created a cross-platform mobile application using React Native for task management. Features include push notifications, offline sync, and team collaboration tools.",
+          "technologies": ["React Native", "Firebase", "Redux", "Push Notifications"]
+        }
+      ]
+    }
+  }

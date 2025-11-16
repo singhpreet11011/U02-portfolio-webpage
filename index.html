@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arshpreet Singh — Full Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Arshpreet Singh - Full Stack Developer and Data Engineer specializing in scalable web solutions, API development, and cloud technologies.">
+  <meta name="keywords" content="Full Stack Developer, Data Engineer, Web Development, JavaScript, React, Node.js, AWS">
+  <meta name="author" content="Arshpreet Singh">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Arshpreet Singh - Full Stack Developer Portfolio">
+  <meta property="og:description" content="Experienced Full Stack Developer and Data Engineer building smart, scalable solutions for the web.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arshpreetsingh.com">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-spinner"></div>
+      <p data-lang="misc.loading">Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home">
+        <span class="logo">Arshpreet Singh</span>
+      </a>
+      
+      <nav aria-label="Primary">
+        <ul id="primaryNav">
+          <li><a class="active" href="#home" data-lang="nav.home">Home</a></li>
+          <li><a href="#about" data-lang="nav.about">About</a></li>
+          <li><a href="#stack" data-lang="nav.techStack">Tech Stack</a></li>
+          <li><a href="#projects" data-lang="nav.projects">Projects</a></li>
+          <li><a href="#contact" data-lang="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Language Toggle -->
+      <div class="language-toggle">
+        <button class="lang-btn active" data-lang-switch="en">EN</button>
+        <button class="lang-btn" data-lang-switch="sv">SV</button>
+      </div>
+      
+      <!-- Theme Toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg id="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <svg id="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span id="themeLabel" data-lang="misc.darkMode">Dark</span>
+      </button>
+      
+      <!-- Social Links -->
+      <div class="social">
+        <a aria-label="LinkedIn" href="https://www.linkedin.com/in/arshpreetsingh001211" target="_blank" rel="noopener noreferrer">in</a>
+      </div>
+      
+      <!-- Mobile Menu Toggle -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="container hero">
+      <div class="hero-wrap">
+        <div class="left">
+          <h1>
+            <span data-lang="hero.greeting">Hi 👋,</span><br>
+            <span data-lang="hero.intro">My name is</span><br>
+            <span class="name">Arshpreet Singh</span><br>
+            <span class="typing-text" data-lang="hero.tagline">I build smart, scalable solutions for the web, data, and beyond.</span>
+          </h1>
+        </div>
+        <div class="right">
+          <div class="avatar-ring">
+            <div class="inner">
+              <img src="images/avatar.jpg" alt="Portrait of Arshpreet Singh">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section with Dynamic CV -->
+    <section id="about" class="container section">
+      <h2 data-lang="about.title">About Me</h2>
+      <p class="lead" data-lang="about.description">
+        Versatile professional skilled in bridging business needs with technical solutions. Experienced in business analysis, full stack and software development, and marketing technology. Strong expertise in backend systems, API development, and database design — ensuring scalable, data-driven, and efficient solutions across modern platforms.
+      </p>
+
+      <!-- CV Filter Buttons -->
+      <div class="cv-section">
+        <div class="cv-filters">
+          <button class="filter-btn active" data-filter="all" data-lang="about.filterAll">All</button>
+          <button class="filter-btn" data-filter="work" data-lang="about.filterWork">Work Experience</button>
+          <button class="filter-btn" data-filter="education" data-lang="about.filterEducation">Education</button>
+        </div>
+
+        <!-- Work Experience Section (Loaded from JSON) -->
+        <div id="work-section" class="section" style="padding-top:1.2rem">
+          <h2 data-lang="about.workTitle">Work Experience</h2>
+          <div class="list" id="cv-work">
+            <!-- Work experience items rendered from JSON -->
+          </div>
+        </div>
+
+        <!-- Education Section (Loaded from JSON) -->
+        <div id="education-section" class="section" style="padding-top:1.2rem">
+          <h2 data-lang="about.educationTitle">Education</h2>
+          <div class="list" id="cv-education">
+            <!-- Education items rendered from JSON -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="stack" class="container section">
+      <h2 data-lang="techStack.title">My Tech Stack</h2>
+      <p class="lead" data-lang="techStack.subtitle">Technologies I've been working with recently</p>
+      <div class="grid-icons">
+        <div class="icon fade-in">
+          <img src="icons/html.svg" alt="HTML5">
+          <span>HTML5</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/css.svg" alt="CSS3">
+          <span>CSS3</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/js.svg" alt="JavaScript">
+          <span>JavaScript</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/logos_react-1.svg" alt="React">
+          <span>React</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/logos_bootstrap.svg" alt="Bootstrap">
+          <span>Bootstrap</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/logos_sass-1.svg" alt="Sass">
+          <span>Sass</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/git.png" alt="GitHub">
+          <span>GitHub</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/logos_git-icon.svg" alt="Git">
+          <span>Git</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/vscode.svg" alt="VS Code">
+          <span>VS Code</span>
+        </div>
+        <div class="icon fade-in">
+          <img src="icons/tailwind.svg" alt="Tailwind CSS">
+          <span>Tailwind</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container section">
+      <div class="projects-header">
+        <div>
+          <h2 data-lang="projects.title">Projects</h2>
+          <p class="lead" data-lang="projects.subtitle">Things I've built so far</p>
+        </div>
+        <div class="view-toggle">
+          <button class="view-btn active" data-view="grid" aria-label="Grid view">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+            </svg>
+          </button>
+          <button class="view-btn" data-view="list" aria-label="List view">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="3" y="4" width="18" height="2"></rect>
+              <rect x="3" y="11" width="18" height="2"></rect>
+              <rect x="3" y="18" width="18" height="2"></rect>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid" id="projects-grid">
+        <!-- Cards are still static HTML but match the CV projects -->
+        <!-- You can later wire these also to JSON if you want -->
+        <!-- Project 1 -->
+        <article class="card project-card fade-in">
+          <img class="cover" src="images/thumb1.svg" alt="ETL Pipeline Project">
+          <div class="body">
+            <h3>Scalable ETL Pipeline for Metadata Management</h3>
+            <p class="small">
+              Built a Node.js-based ETL pipeline (MongoDB → DynamoDB) with incremental updates and automated monitoring in AWS, reducing runtime by 40%. Implemented real-time data validation, error handling, and automated alerts for pipeline failures.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">DynamoDB</span>
+              <span class="tech-tag">AWS Lambda</span>
+            </div>
+            <div class="actions">
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Live Demo
+              </a>
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card project-card fade-in">
+          <img class="cover" src="images/thumb2.svg" alt="Log Analysis Project">
+          <div class="body">
+            <h3>Real-time Log Analysis and Smart Alarms</h3>
+            <p class="small">
+              Developed a serverless pipeline (AWS Lambda, CloudWatch, Slack API) for real-time log analysis and anomaly detection, reducing incident response time by 30%. Implemented machine learning algorithms for predictive alerting.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">AWS Lambda</span>
+              <span class="tech-tag">CloudWatch</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Slack API</span>
+            </div>
+            <div class="actions">
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Live Demo
+              </a>
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card project-card fade-in">
+          <img class="cover" src="images/thumb3.svg" alt="API Enhancement Project">
+          <div class="body">
+            <h3>API Enhancements and Data Delivery Optimization</h3>
+            <p class="small">
+              Improved internal REST APIs with parameters, caching, and pagination, reducing response times by 50% and increasing reliable data delivery for marketing and analytics teams. Implemented GraphQL endpoints for flexible data queries.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">GraphQL</span>
+              <span class="tech-tag">Redis</span>
+            </div>
+            <div class="actions">
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Live Demo
+              </a>
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="card project-card fade-in">
+          <img class="cover" src="images/thumb4.svg" alt="E-commerce Platform">
+          <div class="body">
+            <h3>Full-Stack E-commerce Platform</h3>
+            <p class="small">
+              Developed a complete e-commerce solution with React frontend and Node.js backend. Features include user authentication, payment processing, inventory management, and real-time order tracking.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Stripe API</span>
+            </div>
+            <div class="actions">
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Live Demo
+              </a>
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="card project-card fade-in">
+          <img class="cover" src="images/thumb5.svg" alt="Analytics Dashboard">
+          <div class="body">
+            <h3>Real-time Analytics Dashboard</h3>
+            <p class="small">
+              Built a comprehensive analytics dashboard using React and D3.js for data visualization. Integrated with multiple data sources and implemented real-time updates using WebSocket connections.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">D3.js</span>
+              <span class="tech-tag">WebSocket</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+            <div class="actions">
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Live Demo
+              </a>
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="card project-card fade-in">
+          <img class="cover" src="images/thumb6.svg" alt="Mobile App">
+          <div class="body">
+            <h3>Task Management Mobile App</h3>
+            <p class="small">
+              Created a cross-platform mobile application using React Native for task management. Features include push notifications, offline sync, and team collaboration tools.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">React Native</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">Redux</span>
+              <span class="tech-tag">Push Notifications</span>
+            </div>
+            <div class="actions">
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                Live Demo
+              </a>
+              <a href="#" class="action">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container section center">
+      <div>
+        <p class="big" data-lang="contact.title">Get In Touch</p>
+        <p class="lead" data-lang="contact.subtitle">I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+        <p class="email">
+          <a href="mailto:arsh.preet.singh@outlook.com">arsh.preet.singh@outlook.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <span data-lang="footer.madeBy">Designed and built by</span> 
+      <a href="#">Arshpreet Singh</a> 
+      <span data-lang="footer.with">with</span> 
+      <a href="#" data-lang="footer.love">Love</a> &amp; 
+      <a href="#" data-lang="footer.coffee">Coffee</a>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal">
+    <div class="modal-content">
+      <button class="close-modal" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <!-- Dynamic content will be loaded here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

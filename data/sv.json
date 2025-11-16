@@ -1,0 +1,202 @@
+{
+    "nav": {
+      "home": "Hem",
+      "about": "Om mig",
+      "techStack": "Teknikstack",
+      "projects": "Projekt",
+      "contact": "Kontakt"
+    },
+    "hero": {
+      "greeting": "Hej 👋,",
+      "intro": "Mitt namn är",
+      "tagline": "Jag bygger smarta, skalbara lösningar för webben, data och mer."
+    },
+    "about": {
+      "title": "Om Mig",
+      "description": "Mångsidig yrkesman skicklig på att överbrygga affärsbehov med tekniska lösningar. Erfaren inom affärsanalys, fullstack- och mjukvaruutveckling samt marknadsföringsteknologi. Stark expertis inom backend-system, API-utveckling och databasdesign — säkerställer skalbara, datadrivna och effektiva lösningar över moderna plattformar.",
+      "workTitle": "Arbetslivserfarenhet",
+      "educationTitle": "Utbildning",
+      "filterAll": "Alla",
+      "filterWork": "Arbetslivserfarenhet",
+      "filterEducation": "Utbildning"
+    },
+    "techStack": {
+      "title": "Min Teknikstack",
+      "subtitle": "Teknologier jag har arbetat med nyligen"
+    },
+    "projects": {
+      "title": "Projekt",
+      "subtitle": "Saker jag har byggt hittills",
+      "liveDemo": "Live Demo",
+      "viewCode": "GitHub",
+      "gridView": "Rutnätsvy",
+      "listView": "Listvy"
+    },
+    "contact": {
+      "title": "Kontakta Mig",
+      "subtitle": "Jag letar för närvarande efter nya möjligheter. Oavsett om du har en fråga eller bara vill säga hej, ska jag göra mitt bästa för att svara dig!"
+    },
+    "footer": {
+      "madeBy": "Designad och byggd av",
+      "with": "med",
+      "love": "Kärlek",
+      "coffee": "Kaffe"
+    },
+    "status": {
+      "fullTime": "Heltid",
+      "partTime": "Deltid",
+      "internship": "Praktik",
+      "freelance": "Frilans",
+      "ongoing": "Pågående",
+      "completed": "Avslutad"
+    },
+    "misc": {
+      "loading": "Laddar Portfolio...",
+      "present": "Nuvarande",
+      "readMore": "Läs mer",
+      "showLess": "Visa mindre",
+      "backToTop": "Till toppen",
+      "darkMode": "Mörkt",
+      "lightMode": "Ljust"
+    },
+    "cv": {
+      "personalInfo": {
+        "name": "Arshpreet Singh",
+        "title": "Fullstack-utvecklare & Dataingenjör",
+        "email": "arsh.preet.singh@outlook.com",
+        "linkedin": "https://www.linkedin.com/in/arshpreetsingh001211",
+        "location": "Stockholm, Sverige",
+        "summary": "Mångsidig yrkesman skicklig på att överbrygga affärsbehov med tekniska lösningar. Erfaren inom affärsanalys, fullstack- och mjukvaruutveckling samt marknadsföringsteknologi. Stark expertis inom backend-system, API-utveckling och databasdesign — säkerställer skalbara, datadrivna och effektiva lösningar över moderna plattformar."
+      },
+      "education": [
+        {
+          "degree": "Fullstack-utvecklare",
+          "institution": "Chas Academy",
+          "location": "Stockholm, Sverige",
+          "startDate": "Aug 2025",
+          "endDate": "Maj 2027",
+          "status": "Pågående",
+          "description": "Avancerat fullstack-utvecklingsprogram som täcker moderna webbteknologier, molntjänster och agila metoder",
+          "skills": ["React", "Node.js", "TypeScript", "AWS", "Docker", "Agile"]
+        },
+        {
+          "degree": "Datautvecklare",
+          "institution": "IHM Business School",
+          "location": "Stockholm, Sverige",
+          "startDate": "Aug 2023",
+          "endDate": "Maj 2025",
+          "status": "Avslutad",
+          "description": "Specialiserat program inom datateknik, big data-teknologier och maskininlärning",
+          "skills": ["Python", "SQL", "Apache Spark", "Maskininlärning", "ETL"]
+        },
+        {
+          "degree": "Certifiering i Cloud",
+          "institution": "AWS Training Center",
+          "location": "Online",
+          "startDate": "Jan 2024",
+          "endDate": "Mar 2024",
+          "status": "Avslutad",
+          "description": "AWS Solutions Architect Associate certifieringsförberedelse",
+          "skills": ["AWS", "Molnarkitektur", "DevOps"]
+        }
+      ],
+      "workExperience": [
+        {
+          "title": "Affärsanalytiker",
+          "company": "Cognizant",
+          "location": "Stockholm, Sverige",
+          "startDate": "Sep 2025",
+          "endDate": "Nuvarande",
+          "employmentType": "Heltid",
+          "description": "Leder digitala transformationsinitiativ och överbryggar tekniska lösningar med affärskrav",
+          "responsibilities": [
+            "Analyserar affärskrav och översätter dem till tekniska specifikationer",
+            "Samarbetar med tvärfunktionella team för att leverera företagslösningar",
+            "Implementerar datadrivna beslutsprocesser",
+            "Optimerar affärsprocesser med automatisering och AI"
+          ],
+          "technologies": ["JIRA", "Confluence", "SQL", "Power BI", "Python"]
+        },
+        {
+          "title": "MarTech-ingenjör",
+          "company": "Warner Bros. Discovery",
+          "location": "Stockholm, Sverige",
+          "startDate": "Okt 2024",
+          "endDate": "Maj 2025",
+          "employmentType": "Heltid",
+          "description": "Utvecklade och underhöll marknadsföringsteknologi för streamingtjänster",
+          "responsibilities": [
+            "Byggde skalbara ETL-pipelines för marknadsföringsdatabearbetning",
+            "Integrerade flera marknadsföringsplattformar via API:er",
+            "Utvecklade realtidsanalysinstrumentpaneler",
+            "Minskade databehandlingstiden med 40% genom optimering"
+          ],
+          "technologies": ["Node.js", "AWS", "MongoDB", "DynamoDB", "REST API:er"]
+        },
+        {
+          "title": "WordPress-webbutvecklare",
+          "company": "Cosmo Consultants",
+          "location": "Indien",
+          "startDate": "Apr 2021",
+          "endDate": "Jul 2023",
+          "employmentType": "Deltid",
+          "description": "Utvecklade anpassade WordPress-lösningar för internationella kunder",
+          "responsibilities": [
+            "Skapade anpassade WordPress-teman och plugins",
+            "Implementerade e-handelslösningar med WooCommerce",
+            "Optimerade webbplatsprestanda och SEO",
+            "Hanterade kundrelationer och projekttidslinjer"
+          ],
+          "technologies": ["WordPress", "PHP", "MySQL", "JavaScript", "WooCommerce"]
+        },
+        {
+          "title": "Frilans Webbutvecklare",
+          "company": "Egenföretagare",
+          "location": "Distans",
+          "startDate": "Jun 2020",
+          "endDate": "Dec 2020",
+          "employmentType": "Frilans",
+          "description": "Tillhandahöll webbutvecklingstjänster för småföretag",
+          "responsibilities": [
+            "Designade och utvecklade responsiva webbplatser",
+            "Implementerade SEO bästa praxis",
+            "Hanterade hosting och domänkonfigurationer",
+            "Tillhandahöll löpande underhåll och support"
+          ],
+          "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap"]
+        }
+      ],
+      "projects": [
+        {
+          "title": "Skalbar ETL-pipeline för Metadatahantering",
+          "description": "Byggde en Node.js-baserad ETL-pipeline (MongoDB → DynamoDB) med inkrementella uppdateringar och automatiserad övervakning i AWS, minskade körtiden med 40%. Implementerade realtidsdatavalidering, felhantering och automatiska varningar för pipeline-fel.",
+          "technologies": ["Node.js", "MongoDB", "DynamoDB", "AWS Lambda"]
+        },
+        {
+          "title": "Realtidslogganalys och Smarta Larm",
+          "description": "Utvecklade en serverlös pipeline (AWS Lambda, CloudWatch, Slack API) för realtidslogganalys och anomalidetektering, minskade incidentresponstiden med 30%. Implementerade maskininlärningsalgoritmer för prediktiv varning.",
+          "technologies": ["AWS Lambda", "CloudWatch", "Python", "Slack API"]
+        },
+        {
+          "title": "API-förbättringar och Dataleveransoptimering",
+          "description": "Förbättrade interna REST API:er med parametrar, cachning och paginering, minskade svarstiderna med 50% och ökade tillförlitlig dataleverans för marknadsförings- och analysteam. Implementerade GraphQL-endpoints för flexibla datafrågor.",
+          "technologies": ["Node.js", "Express", "GraphQL", "Redis"]
+        },
+        {
+          "title": "Fullstack E-handelsplattform",
+          "description": "Utvecklade en komplett e-handelslösning med React frontend och Node.js backend. Funktioner inkluderar användarautentisering, betalningsbearbetning, lagerhantering och realtidsorderspårning.",
+          "technologies": ["React", "Node.js", "MongoDB", "Stripe API"]
+        },
+        {
+          "title": "Realtidsanalysinstrumentpanel",
+          "description": "Byggde en omfattande analysinstrumentpanel med React och D3.js för datavisualisering. Integrerad med flera datakällor och implementerade realtidsuppdateringar med WebSocket-anslutningar.",
+          "technologies": ["React", "D3.js", "WebSocket", "PostgreSQL"]
+        },
+        {
+          "title": "Uppgiftshanteringsmobilapp",
+          "description": "Skapade en plattformsoberoende mobilapplikation med React Native för uppgiftshantering. Funktioner inkluderar push-notiser, offline-synkronisering och samarbetsverktyg för team.",
+          "technologies": ["React Native", "Firebase", "Redux", "Push-notiser"]
+        }
+      ]
+    }
+  }
